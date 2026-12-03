@@ -6,8 +6,6 @@ A multi-year personal income, savings, and expense tracking system built with **
 
 ![Personal Finance Dashboard](Dashboard.png)
 
-> **Note:** Upload your `dashboard_snapshot.png` image inside an `assets/` folder in your repository so it renders automatically above.
-
 ## 🎯 Problem Statement & Objectives
 
 ### Business Challenge
