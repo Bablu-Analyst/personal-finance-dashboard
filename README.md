@@ -4,7 +4,7 @@ A multi-year personal income, savings, and expense tracking system built with **
 
 ## 📸 Power BI Dashboard Snapshot
 
-![Personal Finance Dashboard](assets/dashboard_snapshot.png)
+![Personal Finance Dashboard](Dashboard.png)
 
 > **Note:** Upload your `dashboard_snapshot.png` image inside an `assets/` folder in your repository so it renders automatically above.
 
